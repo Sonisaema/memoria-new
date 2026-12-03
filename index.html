@@ -19,7 +19,7 @@
 <section id="history" class="panel hidden"><div class="top"><h2>Мои результаты</h2><button id="historyBack" class="secondary small">Назад</button></div><div id="historyList" class="muted">Загрузка…</div></section><div class="foot">MEMORIA · Подготовка к ЕНТ · История Казахстана</div></div>
 <script>
 const SUPABASE_URL="https://vdxyynshjfxiqryfhoex.supabase.co";
-const SUPABASE_KEY="sb_publishable_WYyg6eNh3XfMFODHwK5Rzg_-9K9aBqt6";
+const SUPABASE_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZkeHl5bnNoamZ4aXFyeWZob2V4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2OTI1OTIsImV4cCI6MjExMTI2ODU5Mn0.tlkmWYujOYcATfSUDLZsfzg6MvvkFTeLojPTKEScdL4";
 const BANK_SOURCE="https://raw.githubusercontent.com/Sonisaema/ent-history-trainer/main/index.html";
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storage:localStorage}});
 const $=id=>document.getElementById(id),letters=["А","Б","В","Г"];
